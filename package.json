@@ -8,6 +8,7 @@
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
     "test": "npx mocha \"test/**/*.test.js\"",
+    "test:k6": "k6 run test/k6/main.js",
     "stryker": "npx stryker run"
   },
   "author": "",

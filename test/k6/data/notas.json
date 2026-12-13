@@ -1,0 +1,28 @@
+[
+  {
+    "tipo": "prova",
+    "valor": 8.5,
+    "descricao": "Prova 1 - Fundamentos de Performance"
+  },
+  {
+    "tipo": "trabalho",
+    "valor": 9.0,
+    "descricao": "Trabalho Prático - Modelagem de Carga"
+  },
+  {
+    "tipo": "participacao",
+    "valor": 7.5,
+    "descricao": "Participação em laboratório prático"
+  },
+  {
+    "tipo": "prova",
+    "valor": 10,
+    "descricao": "Avaliação Final - Análise de Métricas"
+  },
+  {
+    "tipo": "trabalho",
+    "valor": 8.2,
+    "descricao": "Estudo de Caso - Testes com K6"
+  }
+]
+
